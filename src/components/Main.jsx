@@ -8,7 +8,7 @@ export default function Main() {
 
         <div className="container">
           <div className="data">
-            <img className="info-img" src="/public/hijoma.svg" alt="Hijoma" />
+<img className="info-img" src="/hijoma.svg" alt="Hijoma" />
             <div>
               <h3>Hijoma</h3>
               <p className="text hijoma-text">
