@@ -24,7 +24,7 @@ export default function Main() {
           <div className="data">
             <img
               className="info-img"
-              src="/public/masaj.svg"
+              src="/masaj.svg"
               alt="Massaj terapiya"
             />
             <div>
@@ -41,7 +41,7 @@ export default function Main() {
           <div className="data">
             <img
               className="info-img"
-              src="/public/zuluk.svg"
+              src="/zuluk.svg"
               alt="Zuluk bilan davolash"
             />
             <div>
@@ -60,7 +60,7 @@ export default function Main() {
           <div className="data">
             <img
               className="/src/assets/asal.svg"
-              src="/public/asal.svg"
+              src="/asal.svg"
               alt="Asal terapiya"
             />
             <div>

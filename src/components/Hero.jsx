@@ -17,7 +17,7 @@ export default function Hero() {
               <b className="">QABULGA YOZILISH</b>
             </a>
           </div>
-          <img className="hero-img" src="/public/hero-img.svg" alt="" />
+          <img className="hero-img" src="/hero-img.svg" alt="" />
         </div>
       </div>
     </section>
